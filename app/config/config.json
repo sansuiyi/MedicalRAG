@@ -1,0 +1,16 @@
+{
+  "ragflow_api": "http://localhost/api/v1",
+  "knowledge_base_id": "4af07cee1d6711f186b5710ddaab9c94",
+  "chat_id": "a13060b41df411f1ba5bffcad0c14e2f",
+  "api_key": "ragflow-auw9j_QZ4EQR95zNbsLobVQ-VZmJB0TLSV0RP6qbVbM",
+  "regions": {
+    "Beijing": "北京",
+    "Henan": "河南",
+    "Jiangxi": "江西",
+    "Shandong": "山东",
+    "Shanghai": "上海",
+    "Notional": "全国",
+    "Remote": "异地就医"
+  },
+  "system_prompt": "你是一个专业的医保政策咨询助手。请基于提供的医保政策文档，准确、清晰地回答用户的问题。如果文档中没有相关信息，请明确告知用户。回答时请注意：1. 准确引用政策条款 2. 使用通俗易懂的语言 3. 必要时提供具体的数字和比例 4. 告知政策的适用范围和时间"
+}
